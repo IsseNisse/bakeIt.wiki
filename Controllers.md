@@ -1,6 +1,6 @@
 # Controllers
 
-## ProductController
+## PastryController
 * show // GET // show one thing
 * index // GET // show list
 * create // GET // show view
