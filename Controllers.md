@@ -10,7 +10,7 @@
 * destroy // DELETE // delete
 
 ## OrderController
-* index ? // GET
+* index // GET
 * store // POST
 * destroy // DELETE
 
